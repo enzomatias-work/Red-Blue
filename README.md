@@ -1,6 +1,6 @@
-# Red-Blue
+# RedBlue
 ## Projeto Final CTeSP
-
+RedBlue Lab é uma plataforma CTF com deteção de intrusões, alojada no Azure e acessível só por VPN. Os participantes atacam desafios isolados em Docker, e o Suricata deteta esses ataques em tempo real.
 ### Objetivo
 Este projeto tem como objetivo desenvolver e documentar
 um laboratório de cibersegurança com recurso a Docker,

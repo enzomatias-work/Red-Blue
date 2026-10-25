@@ -1,7 +1,4 @@
 # Red-Blue
-Projeto Final-CTesp
-
-# Red-Blue
 ## Projeto Final CTeSP
 
 ### Objetivo

@@ -4,7 +4,7 @@ RedBlue Lab é uma plataforma CTF com deteção de intrusões, alojada no Azure 
 ### Objetivo
 Este projeto tem como objetivo desenvolver e documentar
 um laboratório de cibersegurança com recurso a Docker,
-Terraform, Suricata e WireGuard.
+Terraform, Suricata e WireGuard. [Arquitetura] (`docs/arquitetura`)
 
 ### Estrutura do projeto
 - `docs/`: requisitos, soluções, arquitetura e evidências.

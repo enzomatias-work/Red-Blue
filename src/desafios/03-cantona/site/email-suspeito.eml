@@ -1,0 +1,27 @@
+Return-Path: <bounce@mailer-x9.example>
+Received: from mailer-x9.example (unknown [203.0.113.45])
+ by mx.correio-cliente.example with ESMTP id 4F8A21C9;
+ Tue, 27 Oct 2026 09:12:44 +0000
+Authentication-Results: mx.correio-cliente.example;
+ spf=fail (IP do remetente nao autorizado) smtp.mailfrom=atlantic0-digital.example;
+ dkim=none (sem assinatura);
+ dmarc=fail header.from=atlantic0-digital.example
+From: "Banco Atlântico Digital" <seguranca@atlantic0-digital.example>
+Reply-To: <suporte@verifica-conta.example>
+To: cliente@correio-cliente.example
+Subject: URGENTE: a sua conta sera bloqueada em 24 horas
+Date: Tue, 27 Oct 2026 09:12:40 +0000
+Message-ID: <20261027091240.8841@mailer-x9.example>
+MIME-Version: 1.0
+Content-Type: text/html; charset=UTF-8
+
+<html>
+<body>
+<p>Caro cliente,</p>
+<p>Detetámos <b>atividade suspeita</b> na sua conta. Para evitar o bloqueio
+definitivo, tem de confirmar os seus dados <b>nas próximas 24 horas</b>.</p>
+<p><a href="http://atlantic0-digital.example/login">https://atlantico-digital.example/login</a></p>
+<p>Se não o fizer, a conta será encerrada e perderá o acesso aos seus fundos.</p>
+<p>Obrigado,<br>Equipa de Segurança, Banco Atlântico Digital</p>
+</body>
+</html>

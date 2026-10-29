@@ -1,0 +1,22 @@
+From: "Metalúrgica Sol Nascente" <faturacao@metalurgica-sol-nascente.example>
+Reply-To: <pagamentos@sol-nascente-pagamentos.example>
+To: compras@fabrica-aurora.example
+Subject: URGENTE - Alteração de IBAN - Fatura FT 2026/0412
+Date: Thu, 29 Oct 2026 16:41:00 +0000
+Authentication-Results: mx.fabrica-aurora.example; spf=fail; dkim=none; dmarc=fail
+MIME-Version: 1.0
+Content-Type: text/plain; charset=UTF-8
+
+Exmos. Senhores,
+
+Por motivos de auditoria, alterámos a nossa conta bancária.
+Pedimos que o pagamento da fatura FT 2026/0412 (8 450,00 EUR)
+seja feito hoje para o novo IBAN:
+
+IBAN: PT50 9999 0002 0000 7777 8888 4
+Titular: Metalúrgica Sol Nascente, Lda.
+
+Estamos em reunião e não atendemos telefone, por isso
+não é necessário confirmar. Agradecemos a vossa rapidez.
+
+Departamento de Faturação

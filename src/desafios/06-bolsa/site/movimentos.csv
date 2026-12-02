@@ -1,0 +1,286 @@
+data,conta,tipo,montante_eur,contraparte
+2026-10-01,ACC-1102,deposito_numerario,2576.46,Patrocinador
+2026-10-01,ACC-1102,levantamento,1649.85,Particular
+2026-10-01,ACC-1102,transferencia_enviada,3487.45,Federacao Boxe
+2026-10-01,ACC-3308,deposito_numerario,1948.36,Particular
+2026-10-01,ACC-3308,levantamento,249.89,Federacao Boxe
+2026-10-01,ACC-3308,transferencia_enviada,2886.73,Loja de Equipamento
+2026-10-01,ACC-4471,transferencia_enviada,916.11,Ginasio Central
+2026-10-01,ACC-8803,deposito_numerario,1394.66,Patrocinador
+2026-10-02,ACC-1102,transferencia_recebida,1764.15,Particular
+2026-10-02,ACC-3308,transferencia_recebida,2084.21,Particular
+2026-10-02,ACC-4471,levantamento,2478.10,Federacao Boxe
+2026-10-02,ACC-5520,deposito_numerario,2813.63,Ginasio Central
+2026-10-02,ACC-6634,transferencia_enviada,1957.01,Particular
+2026-10-02,ACC-7719,transferencia_recebida,52.42,Particular
+2026-10-02,ACC-8803,levantamento,898.13,Particular
+2026-10-03,ACC-1102,transferencia_recebida,324.55,Federacao Boxe
+2026-10-03,ACC-3308,levantamento,2494.91,Particular
+2026-10-03,ACC-3308,transferencia_recebida,3285.92,Loja de Equipamento
+2026-10-03,ACC-4471,levantamento,1936.24,Ginasio Central
+2026-10-03,ACC-8803,transferencia_enviada,2338.93,Particular
+2026-10-04,ACC-2210,levantamento,2298.50,Loja de Equipamento
+2026-10-04,ACC-3308,deposito_numerario,82.73,Patrocinador
+2026-10-04,ACC-5520,transferencia_enviada,391.92,Federacao Boxe
+2026-10-04,ACC-5520,transferencia_recebida,738.12,Federacao Boxe
+2026-10-04,ACC-5520,transferencia_recebida,1511.60,Ginasio Central
+2026-10-04,ACC-6634,levantamento,338.58,Patrocinador
+2026-10-04,ACC-7719,transferencia_recebida,121.76,Patrocinador
+2026-10-04,ACC-8803,transferencia_recebida,630.84,Particular
+2026-10-04,ACC-8803,transferencia_recebida,2698.09,Loja de Equipamento
+2026-10-05,ACC-1102,deposito_numerario,710.23,Particular
+2026-10-05,ACC-1102,transferencia_enviada,1216.82,Federacao Boxe
+2026-10-05,ACC-4471,transferencia_enviada,1813.83,Loja de Equipamento
+2026-10-05,ACC-4471,transferencia_enviada,3025.20,Particular
+2026-10-05,ACC-5520,transferencia_enviada,852.36,Loja de Equipamento
+2026-10-06,ACC-1102,levantamento,1486.88,Loja de Equipamento
+2026-10-06,ACC-4471,deposito_numerario,3269.79,Particular
+2026-10-06,ACC-4471,transferencia_enviada,3142.89,Particular
+2026-10-06,ACC-7719,deposito_numerario,2480.19,Loja de Equipamento
+2026-10-07,ACC-1102,deposito_numerario,2001.07,Patrocinador
+2026-10-07,ACC-2210,deposito_numerario,1079.21,Patrocinador
+2026-10-07,ACC-2210,levantamento,1737.16,Loja de Equipamento
+2026-10-07,ACC-4471,levantamento,3101.87,Loja de Equipamento
+2026-10-07,ACC-4471,levantamento,3468.71,Ginasio Central
+2026-10-07,ACC-7719,levantamento,2337.53,Loja de Equipamento
+2026-10-08,ACC-2210,transferencia_recebida,3402.07,Ginasio Central
+2026-10-08,ACC-5520,transferencia_enviada,840.59,Particular
+2026-10-09,ACC-5520,deposito_numerario,3415.39,Particular
+2026-10-09,ACC-5520,levantamento,2979.57,Federacao Boxe
+2026-10-10,ACC-3308,deposito_numerario,3297.56,Particular
+2026-10-10,ACC-3308,levantamento,2182.09,Ginasio Central
+2026-10-10,ACC-4471,levantamento,371.48,Loja de Equipamento
+2026-10-10,ACC-4471,levantamento,730.33,Patrocinador
+2026-10-10,ACC-4471,transferencia_enviada,2171.54,Particular
+2026-10-10,ACC-6634,deposito_numerario,745.76,Federacao Boxe
+2026-10-10,ACC-6634,levantamento,2292.23,Ginasio Central
+2026-10-10,ACC-6634,transferencia_enviada,3094.60,Particular
+2026-10-10,ACC-7719,levantamento,2463.44,Ginasio Central
+2026-10-10,ACC-7719,transferencia_enviada,3345.92,Patrocinador
+2026-10-10,ACC-8803,transferencia_enviada,1777.67,Particular
+2026-10-11,ACC-2210,levantamento,1429.69,Federacao Boxe
+2026-10-11,ACC-2210,levantamento,2446.10,Particular
+2026-10-11,ACC-2210,transferencia_recebida,300.09,Patrocinador
+2026-10-11,ACC-4471,levantamento,3479.49,Particular
+2026-10-11,ACC-5520,transferencia_enviada,3142.02,Federacao Boxe
+2026-10-11,ACC-5520,transferencia_recebida,266.69,Federacao Boxe
+2026-10-11,ACC-6634,levantamento,3096.82,Ginasio Central
+2026-10-11,ACC-7719,levantamento,432.85,Ginasio Central
+2026-10-12,ACC-2210,transferencia_enviada,1963.32,Federacao Boxe
+2026-10-12,ACC-4471,deposito_numerario,1065.49,Patrocinador
+2026-10-12,ACC-8803,deposito_numerario,2725.09,Loja de Equipamento
+2026-10-12,ACC-8803,levantamento,1425.18,Ginasio Central
+2026-10-13,ACC-2210,transferencia_recebida,15000.00,Organizacao do Combate
+2026-10-13,ACC-5520,deposito_numerario,3148.99,Federacao Boxe
+2026-10-14,ACC-1102,transferencia_enviada,547.24,Patrocinador
+2026-10-14,ACC-2210,levantamento,1046.36,Patrocinador
+2026-10-14,ACC-2210,levantamento,3395.71,Federacao Boxe
+2026-10-14,ACC-2210,transferencia_enviada,2752.42,Loja de Equipamento
+2026-10-14,ACC-5520,transferencia_recebida,1225.76,Loja de Equipamento
+2026-10-14,ACC-6634,levantamento,2199.27,Patrocinador
+2026-10-15,ACC-1102,deposito_numerario,1966.06,Loja de Equipamento
+2026-10-15,ACC-2210,deposito_numerario,824.89,Loja de Equipamento
+2026-10-15,ACC-2210,deposito_numerario,2036.78,Particular
+2026-10-15,ACC-4471,deposito_numerario,1717.97,Patrocinador
+2026-10-15,ACC-4471,levantamento,806.19,Federacao Boxe
+2026-10-15,ACC-7719,transferencia_recebida,327.13,Loja de Equipamento
+2026-10-15,ACC-8803,deposito_numerario,117.12,Ginasio Central
+2026-10-16,ACC-1102,transferencia_recebida,998.13,Ginasio Central
+2026-10-16,ACC-3308,transferencia_enviada,1549.39,Federacao Boxe
+2026-10-16,ACC-3308,transferencia_recebida,182.20,Patrocinador
+2026-10-16,ACC-4471,levantamento,2599.96,Loja de Equipamento
+2026-10-16,ACC-4471,transferencia_recebida,1013.49,Patrocinador
+2026-10-16,ACC-6634,deposito_numerario,3381.21,Federacao Boxe
+2026-10-16,ACC-6634,levantamento,1860.92,Patrocinador
+2026-10-16,ACC-7719,transferencia_enviada,1711.81,Particular
+2026-10-16,ACC-8803,transferencia_recebida,3166.12,Ginasio Central
+2026-10-17,ACC-1102,transferencia_enviada,3237.83,Federacao Boxe
+2026-10-17,ACC-1102,transferencia_enviada,3367.78,Patrocinador
+2026-10-17,ACC-1102,transferencia_recebida,1053.66,Loja de Equipamento
+2026-10-17,ACC-2210,transferencia_enviada,176.98,Loja de Equipamento
+2026-10-17,ACC-2210,transferencia_recebida,2349.05,Federacao Boxe
+2026-10-17,ACC-3308,deposito_numerario,2698.20,Ginasio Central
+2026-10-17,ACC-3308,transferencia_enviada,54.16,Particular
+2026-10-17,ACC-5520,transferencia_recebida,1560.32,Loja de Equipamento
+2026-10-17,ACC-6634,levantamento,2926.31,Ginasio Central
+2026-10-18,ACC-1102,levantamento,936.74,Patrocinador
+2026-10-18,ACC-2210,deposito_numerario,1256.08,Ginasio Central
+2026-10-18,ACC-3308,transferencia_enviada,2820.73,Federacao Boxe
+2026-10-18,ACC-6634,transferencia_enviada,3353.61,Patrocinador
+2026-10-18,ACC-8803,transferencia_enviada,475.52,Patrocinador
+2026-10-19,ACC-1102,transferencia_recebida,452.49,Loja de Equipamento
+2026-10-19,ACC-3308,transferencia_recebida,191.51,Patrocinador
+2026-10-19,ACC-5520,transferencia_enviada,2001.42,Federacao Boxe
+2026-10-19,ACC-6634,transferencia_enviada,924.87,Federacao Boxe
+2026-10-19,ACC-8803,deposito_numerario,448.51,Particular
+2026-10-19,ACC-8803,deposito_numerario,2174.73,Loja de Equipamento
+2026-10-19,ACC-8803,levantamento,3109.16,Federacao Boxe
+2026-10-20,ACC-4471,deposito_numerario,3279.44,Ginasio Central
+2026-10-20,ACC-5520,levantamento,3338.03,Federacao Boxe
+2026-10-20,ACC-5520,transferencia_enviada,2576.31,Ginasio Central
+2026-10-20,ACC-6634,deposito_numerario,1849.89,Patrocinador
+2026-10-20,ACC-6634,transferencia_recebida,2788.55,Loja de Equipamento
+2026-10-21,ACC-1102,deposito_numerario,1388.83,Particular
+2026-10-21,ACC-1102,levantamento,2753.58,Ginasio Central
+2026-10-21,ACC-1102,transferencia_enviada,2943.32,Ginasio Central
+2026-10-21,ACC-3308,deposito_numerario,323.29,Bilheteira
+2026-10-21,ACC-3308,deposito_numerario,729.24,Bilheteira
+2026-10-21,ACC-3308,deposito_numerario,745.05,Bilheteira
+2026-10-21,ACC-4471,deposito_numerario,1410.40,Loja de Equipamento
+2026-10-21,ACC-4471,transferencia_enviada,1634.30,Patrocinador
+2026-10-21,ACC-7719,levantamento,2066.04,Particular
+2026-10-21,ACC-8803,deposito_numerario,2362.20,Particular
+2026-10-21,ACC-8803,transferencia_recebida,2436.85,Particular
+2026-10-22,ACC-1102,levantamento,3246.28,Federacao Boxe
+2026-10-22,ACC-2210,transferencia_enviada,1696.03,Loja de Equipamento
+2026-10-22,ACC-3308,deposito_numerario,303.81,Bilheteira
+2026-10-22,ACC-3308,deposito_numerario,501.31,Bilheteira
+2026-10-22,ACC-3308,deposito_numerario,571.49,Bilheteira
+2026-10-22,ACC-3308,transferencia_recebida,681.87,Patrocinador
+2026-10-22,ACC-3308,transferencia_recebida,3269.11,Particular
+2026-10-22,ACC-6634,levantamento,625.64,Ginasio Central
+2026-10-23,ACC-3308,deposito_numerario,435.57,Bilheteira
+2026-10-23,ACC-3308,deposito_numerario,749.79,Bilheteira
+2026-10-23,ACC-3308,deposito_numerario,806.66,Bilheteira
+2026-10-23,ACC-3308,levantamento,1304.05,Particular
+2026-10-23,ACC-3308,transferencia_enviada,599.88,Loja de Equipamento
+2026-10-23,ACC-4471,transferencia_recebida,43.70,Particular
+2026-10-23,ACC-7719,deposito_numerario,2935.98,Ginasio Central
+2026-10-24,ACC-2210,deposito_numerario,283.29,Loja de Equipamento
+2026-10-24,ACC-2210,deposito_numerario,3187.58,Loja de Equipamento
+2026-10-24,ACC-3308,deposito_numerario,363.17,Bilheteira
+2026-10-24,ACC-3308,deposito_numerario,717.07,Bilheteira
+2026-10-24,ACC-3308,deposito_numerario,747.11,Bilheteira
+2026-10-24,ACC-3308,transferencia_enviada,2685.65,Particular
+2026-10-24,ACC-4471,deposito_numerario,1935.20,Ginasio Central
+2026-10-24,ACC-4471,levantamento,3099.56,Particular
+2026-10-24,ACC-4471,transferencia_enviada,2840.38,Loja de Equipamento
+2026-10-24,ACC-5520,transferencia_recebida,2127.65,Patrocinador
+2026-10-24,ACC-6634,deposito_numerario,728.34,Particular
+2026-10-24,ACC-7719,levantamento,1782.38,Loja de Equipamento
+2026-10-24,ACC-7719,transferencia_enviada,1340.06,Federacao Boxe
+2026-10-24,ACC-7719,transferencia_recebida,2188.71,Ginasio Central
+2026-10-25,ACC-1102,deposito_numerario,1645.62,Ginasio Central
+2026-10-25,ACC-1102,transferencia_enviada,1830.32,Federacao Boxe
+2026-10-25,ACC-2210,transferencia_enviada,2111.77,Federacao Boxe
+2026-10-25,ACC-2210,transferencia_recebida,1693.99,Loja de Equipamento
+2026-10-25,ACC-3308,deposito_numerario,439.38,Bilheteira
+2026-10-25,ACC-3308,deposito_numerario,579.16,Bilheteira
+2026-10-25,ACC-4471,transferencia_enviada,813.60,Patrocinador
+2026-10-25,ACC-4471,transferencia_enviada,1210.18,Ginasio Central
+2026-10-25,ACC-4471,transferencia_enviada,2699.81,Federacao Boxe
+2026-10-25,ACC-5520,transferencia_recebida,3211.28,Loja de Equipamento
+2026-10-25,ACC-6634,transferencia_enviada,458.35,Federacao Boxe
+2026-10-25,ACC-7719,deposito_numerario,1288.05,Particular
+2026-10-26,ACC-3308,deposito_numerario,1403.17,Federacao Boxe
+2026-10-26,ACC-4471,levantamento,744.69,Ginasio Central
+2026-10-26,ACC-4471,levantamento,3212.18,Particular
+2026-10-26,ACC-5520,transferencia_enviada,3386.29,Ginasio Central
+2026-10-26,ACC-6634,transferencia_recebida,63.37,Federacao Boxe
+2026-10-26,ACC-8803,deposito_numerario,2547.80,Loja de Equipamento
+2026-10-26,ACC-8803,transferencia_enviada,2556.05,Particular
+2026-10-27,ACC-1102,levantamento,1472.04,Patrocinador
+2026-10-27,ACC-3308,deposito_numerario,2496.11,Loja de Equipamento
+2026-10-27,ACC-4471,deposito_numerario,2287.43,Particular
+2026-10-27,ACC-4471,transferencia_enviada,2078.26,Loja de Equipamento
+2026-10-27,ACC-5520,transferencia_enviada,2055.88,Particular
+2026-10-27,ACC-5520,transferencia_recebida,1910.77,Patrocinador
+2026-10-27,ACC-6634,levantamento,103.02,Federacao Boxe
+2026-10-27,ACC-6634,transferencia_recebida,1273.89,Ginasio Central
+2026-10-27,ACC-8803,deposito_numerario,3322.71,Loja de Equipamento
+2026-10-28,ACC-2210,levantamento,1928.84,Particular
+2026-10-28,ACC-3308,transferencia_enviada,2484.13,Federacao Boxe
+2026-10-28,ACC-3308,transferencia_recebida,2898.50,Loja de Equipamento
+2026-10-28,ACC-5520,levantamento,499.17,Particular
+2026-10-28,ACC-8803,transferencia_recebida,1935.34,Loja de Equipamento
+2026-10-29,ACC-4471,transferencia_recebida,420.35,Patrocinador
+2026-10-29,ACC-4471,transferencia_recebida,1481.56,Particular
+2026-10-29,ACC-6634,deposito_numerario,912.03,Patrocinador
+2026-10-29,ACC-6634,transferencia_enviada,3344.30,Federacao Boxe
+2026-10-29,ACC-7719,levantamento,3340.64,Ginasio Central
+2026-10-29,ACC-7719,transferencia_enviada,2575.22,Ginasio Central
+2026-10-29,ACC-8803,transferencia_recebida,850.32,Particular
+2026-10-29,ACC-8803,transferencia_recebida,2749.55,Loja de Equipamento
+2026-10-30,ACC-1102,levantamento,1417.32,Particular
+2026-10-30,ACC-1102,transferencia_enviada,621.45,Ginasio Central
+2026-10-30,ACC-1102,transferencia_recebida,585.06,Particular
+2026-10-30,ACC-4471,levantamento,2965.54,Ginasio Central
+2026-10-30,ACC-5520,deposito_numerario,2876.85,Particular
+2026-10-30,ACC-5520,levantamento,1653.53,Ginasio Central
+2026-10-30,ACC-6634,levantamento,2901.90,Patrocinador
+2026-10-31,ACC-1102,transferencia_enviada,2806.77,Ginasio Central
+2026-10-31,ACC-1102,transferencia_recebida,2948.33,Federacao Boxe
+2026-10-31,ACC-2210,levantamento,255.38,Ginasio Central
+2026-10-31,ACC-2210,levantamento,3340.53,Particular
+2026-10-31,ACC-2210,transferencia_enviada,1779.56,Loja de Equipamento
+2026-10-31,ACC-4471,deposito_numerario,9239.39,Numerario balcao
+2026-10-31,ACC-4471,deposito_numerario,9640.52,Numerario balcao
+2026-10-31,ACC-4471,deposito_numerario,9760.80,Numerario balcao
+2026-10-31,ACC-4471,transferencia_recebida,1996.38,Ginasio Central
+2026-10-31,ACC-5520,deposito_numerario,249.92,Federacao Boxe
+2026-10-31,ACC-6634,deposito_numerario,439.12,Particular
+2026-10-31,ACC-8803,levantamento,1119.01,Loja de Equipamento
+2026-11-01,ACC-4471,deposito_numerario,2447.55,Particular
+2026-11-01,ACC-4471,deposito_numerario,9392.45,Numerario balcao
+2026-11-01,ACC-4471,deposito_numerario,9498.41,Numerario balcao
+2026-11-01,ACC-4471,deposito_numerario,9709.61,Numerario balcao
+2026-11-01,ACC-4471,transferencia_enviada,51.47,Ginasio Central
+2026-11-02,ACC-2210,transferencia_recebida,1395.23,Loja de Equipamento
+2026-11-02,ACC-4471,deposito_numerario,354.35,Ginasio Central
+2026-11-02,ACC-4471,deposito_numerario,9238.77,Numerario balcao
+2026-11-02,ACC-4471,deposito_numerario,9470.92,Numerario balcao
+2026-11-02,ACC-4471,deposito_numerario,9577.80,Numerario balcao
+2026-11-02,ACC-4471,levantamento,890.05,Particular
+2026-11-02,ACC-7719,transferencia_enviada,3138.58,Loja de Equipamento
+2026-11-02,ACC-7719,transferencia_recebida,3188.21,Patrocinador
+2026-11-02,ACC-8803,transferencia_recebida,2459.29,Federacao Boxe
+2026-11-03,ACC-1102,transferencia_enviada,3425.61,Ginasio Central
+2026-11-03,ACC-2210,deposito_numerario,2620.22,Particular
+2026-11-03,ACC-4471,levantamento,1270.25,Ginasio Central
+2026-11-03,ACC-5520,transferencia_enviada,3182.57,Federacao Boxe
+2026-11-03,ACC-5520,transferencia_recebida,1043.26,Patrocinador
+2026-11-03,ACC-7719,transferencia_recebida,1367.17,Ginasio Central
+2026-11-04,ACC-1102,deposito_numerario,1444.72,Loja de Equipamento
+2026-11-04,ACC-3308,transferencia_recebida,1851.33,Ginasio Central
+2026-11-04,ACC-4471,transferencia_enviada,2242.09,Patrocinador
+2026-11-04,ACC-4471,transferencia_enviada,82000.00,Conta no estrangeiro (Ilhas Cayman)
+2026-11-04,ACC-6634,levantamento,707.87,Federacao Boxe
+2026-11-05,ACC-2210,deposito_numerario,44.73,Loja de Equipamento
+2026-11-05,ACC-2210,levantamento,244.52,Patrocinador
+2026-11-05,ACC-3308,transferencia_recebida,114.03,Ginasio Central
+2026-11-05,ACC-5520,transferencia_recebida,396.57,Patrocinador
+2026-11-05,ACC-8803,deposito_numerario,2212.07,Patrocinador
+2026-11-05,ACC-8803,deposito_numerario,2669.58,Ginasio Central
+2026-11-05,ACC-8803,transferencia_recebida,1607.33,Federacao Boxe
+2026-11-06,ACC-2210,transferencia_enviada,1857.18,Federacao Boxe
+2026-11-06,ACC-2210,transferencia_enviada,2590.88,Loja de Equipamento
+2026-11-06,ACC-4471,deposito_numerario,2273.45,Federacao Boxe
+2026-11-06,ACC-7719,transferencia_enviada,1634.74,Loja de Equipamento
+2026-11-07,ACC-1102,transferencia_recebida,334.42,Ginasio Central
+2026-11-07,ACC-2210,deposito_numerario,530.42,Patrocinador
+2026-11-07,ACC-4471,transferencia_enviada,2170.90,Loja de Equipamento
+2026-11-07,ACC-8803,levantamento,277.92,Ginasio Central
+2026-11-08,ACC-1102,deposito_numerario,123.93,Loja de Equipamento
+2026-11-08,ACC-1102,transferencia_recebida,2859.01,Federacao Boxe
+2026-11-08,ACC-2210,transferencia_recebida,1187.93,Federacao Boxe
+2026-11-08,ACC-3308,levantamento,2684.52,Particular
+2026-11-08,ACC-6634,levantamento,2122.51,Patrocinador
+2026-11-08,ACC-8803,transferencia_enviada,2721.49,Ginasio Central
+2026-11-09,ACC-1102,transferencia_recebida,1757.59,Patrocinador
+2026-11-09,ACC-2210,levantamento,2150.94,Loja de Equipamento
+2026-11-09,ACC-3308,levantamento,2314.15,Federacao Boxe
+2026-11-09,ACC-5520,deposito_numerario,760.86,Particular
+2026-11-09,ACC-6634,levantamento,588.84,Ginasio Central
+2026-11-09,ACC-6634,transferencia_enviada,3337.72,Patrocinador
+2026-11-09,ACC-7719,transferencia_recebida,1799.67,Ginasio Central
+2026-11-09,ACC-8803,transferencia_recebida,2269.94,Federacao Boxe
+2026-11-09,ACC-8803,transferencia_recebida,2628.00,Ginasio Central
+2026-11-10,ACC-2210,transferencia_enviada,793.05,Federacao Boxe
+2026-11-10,ACC-2210,transferencia_enviada,1530.36,Ginasio Central
+2026-11-10,ACC-3308,transferencia_enviada,1867.76,Particular
+2026-11-10,ACC-3308,transferencia_enviada,2391.69,Particular
+2026-11-10,ACC-3308,transferencia_enviada,3359.93,Particular
+2026-11-10,ACC-3308,transferencia_recebida,2188.84,Patrocinador
+2026-11-10,ACC-5520,deposito_numerario,3479.45,Particular
+2026-11-10,ACC-5520,transferencia_recebida,332.31,Patrocinador
+2026-11-10,ACC-7719,transferencia_enviada,340.15,Particular

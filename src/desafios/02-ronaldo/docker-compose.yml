@@ -2,7 +2,7 @@ services:
   web:
     build: .
     ports:
-      - "8001:5000"
+      - "8002:5000"
     environment:
       - FLAG=RBLAB{ronaldo_sql_injection}
     mem_limit: 128m

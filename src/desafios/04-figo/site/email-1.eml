@@ -1,20 +1,20 @@
-From: "Metalúrgica Sol Nascente" <faturacao@metalurgica-solnascente.example>
-To: compras@fabrica-aurora.example
-Subject: Fatura FT 2026/0412
+From: "Atlético Rio Verde" <financas@atletico-rioverde.example>
+To: tesouraria@fc-atlantico.example
+Subject: Transferência do jogador - Prestação TR 2026/0412
 Date: Mon, 12 Oct 2026 10:05:00 +0000
-Authentication-Results: mx.fabrica-aurora.example; spf=pass; dkim=pass; dmarc=pass
+Authentication-Results: mx.fc-atlantico.example; spf=pass; dkim=pass; dmarc=pass
 MIME-Version: 1.0
 Content-Type: text/plain; charset=UTF-8
 
 Exmos. Senhores,
 
-Segue a fatura FT 2026/0412.
+Segue a informação para o pagamento da transferência do jogador.
 
-Cliente: Fábrica Aurora, Lda.
-Valor: 8 450,00 EUR
+Comprador: Futebol Clube Atlântico
+Valor desta prestação: 8 450,00 EUR
 Vencimento: 12/11/2026
 IBAN para pagamento: PT50 9999 0001 0000 2222 3333 1
-Titular: Metalúrgica Sol Nascente, Lda.
+Titular: Atlético Rio Verde, SAD
 
 Com os melhores cumprimentos,
-Departamento de Faturação
+Departamento Financeiro

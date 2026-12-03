@@ -4,7 +4,7 @@ services:
     ports:
       - "8002:5000"
     environment:
-      - FLAG=RBLAB{ronaldo_sql_injection}
+      - FLAG=RBLAB{balneario_sql_injection}
     mem_limit: 128m
     cpus: 0.5
     security_opt:

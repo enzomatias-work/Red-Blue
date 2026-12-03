@@ -17,9 +17,10 @@ def init_db():
 
 PAGE = """
 <!DOCTYPE html>
-<html lang="pt"><head><meta charset="utf-8"><title>Clube dos Sócios</title></head>
+<html lang="pt"><head><meta charset="utf-8"><title>Portal do Balneário</title></head>
 <body>
-  <h1>Clube dos Sócios</h1>
+  <h1>Portal do Balneário</h1>
+  <p>Consulta o horário do balneário. Acesso reservado aos jogadores e à equipa técnica.</p>
   <form method="post" action="/login">
     <p>Utilizador: <input name="username"></p>
     <p>Palavra-passe: <input name="password" type="password"></p>
@@ -46,7 +47,7 @@ def login():
     except Exception:
         return render_template_string(PAGE, msg="Erro na consulta."), 500
     if row and row[1] == "admin":
-        return render_template_string(PAGE, msg="Bem-vindo, admin! " + FLAG)
+        return render_template_string(PAGE, msg="Bem-vindo, treinador! " + FLAG)
     if row:
         return render_template_string(PAGE, msg="Bem-vindo, " + row[0] + ". Sem acesso à área reservada.")
     return render_template_string(PAGE, msg="Credenciais inválidas.")

@@ -3,7 +3,7 @@
 
 RedBlue Lab é uma plataforma CTF com deteção de intrusões, alojada no Azure. Os participantes atacam 8 desafios isolados em Docker, e o Suricata deteta esses ataques.
 
-![Arquitetura](docs/arquitetura(2).png)
+![Arquitetura](docs/arquitetura.png)
 
 ### Arquitetura
 - Uma máquina virtual Ubuntu 24.04 no Azure, numa só sub-rede.
